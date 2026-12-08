@@ -91,7 +91,7 @@ class UniverseCreationTests {
 
     @Test
     fun `cannot create a universe with no alive cells`() {
-        val universe = Universe.create(gridSize = 3, aliveCells = setOf())
+        val universe = Universe.create(gridSize = 3, aliveCells = emptySet())
 
         expectThat(universe).isLeft().value.isA<UniverseNoAliveCells>()
     }
