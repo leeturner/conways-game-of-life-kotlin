@@ -9,7 +9,7 @@ micronaut-version = "5.2.8"
 micronaut-application = "5.1.0"
 
 # Plugins
-kotlinter = "5.7.0"
+kotlinter = "5.7.1"
 detekt = "2.0.0-alpha.7"
 shadow = "9.6.1"
 
