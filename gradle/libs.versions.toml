@@ -15,7 +15,7 @@ shadow = "9.6.1"
 
 # Libraries
 strikt = "0.35.1"
-arrow = "2.3.0.1"
+arrow = "2.4.0"
 arrow-detekt-rules = "0.4.0"
 korge = "6.0.0"
 # Override for Micronaut platform 5.2.8 (pins 2.22.2 via micronaut-pulsar-bom, vulnerable). Remove once the platform manages >= 2.22.3.
